@@ -80,3 +80,6 @@
 
 2026-ral-continuum-robot-optimization: >-
   Y. Fan, T. D. Ta, and D. Liu, [**"An Optimization Framework for Continuum Robot Parameter Design Based on Workspace Analysis and Simulation,"**](https://ieeexplore.ieee.org/document/11806740) *IEEE Robotics and Automation Letters*, 2026. [DOI](https://doi.org/10.1109/LRA.2026.3756305).
+
+2026-neurips-humimimic: >-
+  N. Le, K. Nguyen, B. L. Tran, T. Q. N. Pham, B. X. Nguyen, T. Do, E. Tjiputra, H. Nguyen, T. D. Ta, B. Huang, H.-N. Nguyen, and A. Nguyen, [**"HumiMimic: Mimetic Embodiment Transfer of Human-Humanoid Interaction from In-the-Wild Videos,"**](https://aioznetwork.github.io/HumiMimic/) *Conference on Neural Information Processing Systems (NeurIPS), 2026*. [arXiv](https://arxiv.org/abs/2610.36615) [PDF](https://arxiv.org/pdf/2610.36615) [Project](https://aioznetwork.github.io/HumiMimic/).
