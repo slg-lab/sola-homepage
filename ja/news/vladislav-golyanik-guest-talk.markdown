@@ -7,6 +7,8 @@ lang: ja
 
 2026年12月10日、Max-Planck-Institut für Informatik の [Dr. Vladislav Golyanik](https://people.mpi-inf.mpg.de/~golyanik/) を慶應義塾大学湘南藤沢キャンパス（SFC）の当研究室にお迎えし、ゲスト講演を開催しました。
 
+![SFC でタイトルスライドの横に立ち、参加者に向けて講演する Dr. Vladislav Golyanik]({{ '/assets/images/news/vladislav-golyanik-guest-talk.jpg' | relative_url }})
+
 ## Structured Representations for 4D Computer Vision
 
 ### 講演概要
