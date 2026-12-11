@@ -1,10 +1,10 @@
 ---
 layout: single
-title: "Vladislav (Vlad) Golyanik gave a guest talk in our group at SFC"
+title: "Dr. Vladislav Golyanik from Max-Planck-Institut für Informatik gave a guest talk at SFC"
 permalink: /news/vladislav-golyanik-guest-talk/
 ---
 
-On December 10, 2026, we welcomed [Vladislav (Vlad) Golyanik](https://people.mpi-inf.mpg.de/~golyanik/), a visiting researcher at Keio University, for a guest talk at Shonan Fujisawa Campus (SFC).
+On December 10, 2026, we welcomed [Dr. Vladislav Golyanik](https://people.mpi-inf.mpg.de/~golyanik/) from Max-Planck-Institut für Informatik for a guest talk at Keio University's Shonan Fujisawa Campus (SFC).
 
 ## Structured Representations for 4D Computer Vision
 

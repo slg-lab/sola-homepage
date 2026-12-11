@@ -1,11 +1,11 @@
 ---
 layout: single
-title: "Vladislav (Vlad) Golyanik 氏が SFC の当研究室でゲスト講演を行いました"
+title: "Max-Planck-Institut für Informatik の Dr. Vladislav Golyanik が SFC でゲスト講演を行いました"
 permalink: /ja/news/vladislav-golyanik-guest-talk/
 lang: ja
 ---
 
-2026年12月10日、慶應義塾大学に訪問研究者として滞在中の [Vladislav (Vlad) Golyanik](https://people.mpi-inf.mpg.de/~golyanik/) 氏を湘南藤沢キャンパス（SFC）の当研究室にお迎えし、ゲスト講演を開催しました。
+2026年12月10日、Max-Planck-Institut für Informatik の [Dr. Vladislav Golyanik](https://people.mpi-inf.mpg.de/~golyanik/) を慶應義塾大学湘南藤沢キャンパス（SFC）の当研究室にお迎えし、ゲスト講演を開催しました。
 
 ## Structured Representations for 4D Computer Vision
 
